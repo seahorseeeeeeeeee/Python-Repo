@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="wrapper navbar__inner">
+        <a class="brand" href="#about" id="brand">Your Name</a>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#github">GitHub</a>
+          <a href="#cv">C.V.</a>
+          <a href="#contact">Contact</a>
+          <button id="themeToggle" class="btn btn-icon" aria-label="Toggle color theme" title="Toggle theme"></button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="section">
+        <div class="wrapper about">
+          <img id="avatar" class="avatar" alt="Profile picture" />
+          <div class="about__text">
+            <h1 id="name">Your Name</h1>
+            <p id="headline" class="muted">Role | Keywords</p>
+            <p id="location" class="muted"></p>
+            <p id="aboutText"></p>
+            <div class="about__actions">
+              <a id="emailLink" class="btn" href="#">Email me</a>
+              <a href="#cv" class="btn btn-ghost">View C.V.</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="wrapper">
+          <div class="section__head">
+            <h2>Projects</h2>
+            <div id="projectFilters" class="filters" aria-label="Project filters"></div>
+          </div>
+          <div id="projectsGrid" class="grid"></div>
+        </div>
+      </section>
+
+      <section id="github" class="section">
+        <div class="wrapper">
+          <div class="section__head">
+            <h2>GitHub</h2>
+            <p id="githubSubtitle" class="muted"></p>
+          </div>
+          <div id="githubGrid" class="grid"></div>
+          <div id="githubNotice" class="notice" hidden></div>
+        </div>
+      </section>
+
+      <section id="cv" class="section">
+        <div class="wrapper">
+          <h2>C.V.</h2>
+          <div class="cv__actions">
+            <a id="cvDownload" class="btn" href="#" download>Download C.V.</a>
+            <a id="cvOpen" class="btn btn-ghost" href="#" target="_blank" rel="noopener">Open in new tab</a>
+          </div>
+          <div class="cv__frame">
+            <iframe id="cvFrame" title="Curriculum Vitae" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="wrapper">
+          <h2>Contact & Social</h2>
+          <div id="socialLinks" class="social"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrapper">
+        <p class="muted">© <span id="year"></span> <span id="footerName">Your Name</span>. Built with HTML, CSS, and JS.</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/script.js" defer></script>
+  </body>
+</html>

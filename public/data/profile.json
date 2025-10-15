@@ -1,0 +1,62 @@
+{
+  "site": {
+    "title": "Your Name — Portfolio",
+    "theme": "system"
+  },
+  "profile": {
+    "name": "Your Name",
+    "headline": "Software Engineer | Web | Open Source",
+    "location": "City, Country",
+    "email": "you@example.com",
+    "about": "Short bio about you. Highlight your expertise, interests, and what you’re looking for.",
+    "avatar": "assets/img/avatar.jpg"
+  },
+  "social": [
+    { "label": "GitHub", "url": "https://github.com/yourusername" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/yourprofile" },
+    { "label": "Twitter", "url": "https://twitter.com/yourhandle" },
+    { "label": "Email", "url": "mailto:you@example.com" }
+  ],
+  "cv": {
+    "url": "assets/cv/your-cv.pdf",
+    "downloadName": "YourName-CV.pdf"
+  },
+  "github": {
+    "username": "yourusername",
+    "showForks": false,
+    "sortBy": "stars",
+    "limit": 6,
+    "pinned": []
+  },
+  "projects": [
+    {
+      "title": "Project Alpha",
+      "description": "A concise description of your project and its purpose.",
+      "tags": ["TypeScript", "React", "API"],
+      "links": {
+        "demo": "https://example.com",
+        "repo": "https://github.com/yourusername/project-alpha"
+      },
+      "progress": 70,
+      "milestones": [
+        { "label": "MVP", "date": "2025-08-01", "complete": true },
+        { "label": "Beta", "date": "2025-09-15", "complete": true },
+        { "label": "1.0", "date": "2025-12-01", "complete": false }
+      ]
+    },
+    {
+      "title": "Project Bravo",
+      "description": "Another project with different technologies and outcomes.",
+      "tags": ["Python", "Data"],
+      "links": {
+        "demo": "",
+        "repo": "https://github.com/yourusername/project-bravo"
+      },
+      "progress": 35,
+      "milestones": [
+        { "label": "Research", "date": "2025-06-01", "complete": true },
+        { "label": "Prototype", "date": "2025-08-01", "complete": false }
+      ]
+    }
+  ]
+}
