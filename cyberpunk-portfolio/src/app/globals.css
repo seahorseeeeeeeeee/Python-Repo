@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+/* Cyberpunk theme variables */
+:root {
+  --cp-bg: #0b0e13; /* deep night */
+  --cp-fg: #e6f2ff; /* soft ice */
+  --cp-cyan: #00eaff; /* neon cyan */
+  --cp-magenta: #ff00ff; /* neon magenta */
+  --cp-yellow: #f8f800; /* neon yellow */
+  --cp-purple: #8a2be2; /* electric purple */
+  --cp-card: #0f1420; /* panel */
+  --cp-border: rgba(0, 234, 255, 0.35);
+}
+
+@theme inline {
+  --color-cp-bg: var(--cp-bg);
+  --color-cp-fg: var(--cp-fg);
+  --color-cp-cyan: var(--cp-cyan);
+  --color-cp-magenta: var(--cp-magenta);
+  --color-cp-yellow: var(--cp-yellow);
+  --color-cp-purple: var(--cp-purple);
+  --color-cp-card: var(--cp-card);
+  --color-cp-border: var(--cp-border);
+  --font-sans: var(--font-orbitron);
+  --font-mono: var(--font-share-tech-mono);
+}
+
+body {
+  background: var(--cp-bg);
+  color: var(--cp-fg);
+}
+
+/* Neon utilities */
+.neon-text {
+  text-shadow: 0 0 10px var(--cp-cyan), 0 0 20px var(--cp-cyan), 0 0 30px var(--cp-magenta);
+}
+
+.neon-border {
+  box-shadow: 0 0 0 1px var(--cp-border) inset, 0 0 10px rgba(0, 234, 255, 0.25), 0 0 30px rgba(255, 0, 255, 0.15);
+}
+
+.glow-cyan {
+  filter: drop-shadow(0 0 0.35rem var(--cp-cyan));
+}
+
+.glow-magenta {
+  filter: drop-shadow(0 0 0.35rem var(--cp-magenta));
+}
+
+/* Background layers */
+.bg-cp-radial {
+  background: radial-gradient(1200px 600px at 80% 10%, rgba(255, 0, 255, 0.12), transparent 60%),
+    radial-gradient(900px 500px at 10% 80%, rgba(0, 234, 255, 0.12), transparent 60%);
+}
+
+.bg-cp-grid {
+  background-image: linear-gradient(rgba(0, 234, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 0, 255, 0.08) 1px, transparent 1px);
+  background-size: 40px 40px, 40px 40px;
+  background-position: -1px -1px, -1px -1px;
+}
+
+/* Card */
+.cp-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0) 60%), var(--cp-card);
+  border: 1px solid var(--cp-border);
+  border-radius: 14px;
+}
+
+/* Accent gradient text */
+.cp-gradient-text {
+  background: linear-gradient(90deg, var(--cp-cyan), var(--cp-magenta) 60%, var(--cp-yellow));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Simple container utility (fallback if container class not configured) */
+.container {
+  max-width: 1100px;
+}
